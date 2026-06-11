@@ -1,0 +1,17 @@
+[package]
+name = "cpustat-sampler"
+version = "0.1.0"
+edition = "2021"
+authors = ["hdnyo"]
+description = "Sample /proc/stat CPU counters and print usage deltas."
+license = "MIT"
+
+[lib]
+name = "cpustat"
+path = "src/lib.rs"
+
+[[bin]]
+name = "cpustat"
+path = "src/main.rs"
+
+[dependencies]
